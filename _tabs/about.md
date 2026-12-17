@@ -500,7 +500,7 @@ html body #main-wrapper #about-gallery figure.gallery-item > figcaption.gallery-
          style="display:block !important; width:100% !important; max-width:100% !important; height:auto !important; margin:0 !important; padding:0 !important; border:0 !important; border-radius:0 !important; box-shadow:none !important; vertical-align:top !important;"
          src="/assets/img/gallery/imrec.jpg"
          title="4th International Multidisciplinary Research-Based Extension Conference (2026)"
-         alt="Christony Duyapat presented his paper titled, "Evaluating Mathematics Content on Social Media Platforms: Basis for Research-Based Content Creator Guidelines"">
+         alt="Christony Duyapat presented his paper titled, Evaluating Mathematics Content on Social Media Platforms: Basis for Research-Based Content Creator Guidelines">
     <figcaption class="gallery-caption">4th IMREC (2026)</figcaption>
   </figure>
 
@@ -509,7 +509,7 @@ html body #main-wrapper #about-gallery figure.gallery-item > figcaption.gallery-
          style="display:block !important; width:100% !important; max-width:100% !important; height:auto !important; margin:0 !important; padding:0 !important; border:0 !important; border-radius:0 !important; box-shadow:none !important; vertical-align:top !important;"
          src="/assets/img/gallery/imrec_2.jpg"
          title="4th International Multidisciplinary Research-Based Extension Conference (2026)"
-         alt="Christony Duyapat presented his paper titled, "Evaluating Mathematics Content on Social Media Platforms: Basis for Research-Based Content Creator Guidelines"">
+         alt="Christony Duyapat presented his paper titled, Evaluating Mathematics Content on Social Media Platforms: Basis for Research-Based Content Creator Guidelines">
     <figcaption class="gallery-caption">4th IMREC (2026)</figcaption>
   </figure>
 </div>
